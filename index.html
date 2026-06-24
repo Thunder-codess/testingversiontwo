@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creatix — Sip. Savor. Smile.</title>
+  <meta name="description" content="Creatix is a cozy cafe serving coffee, pastries, boba & brunch. Sip. Savor. Smile." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;0,9..144,900;1,9..144,400;1,9..144,700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" type="text/css" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/cart.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" class="navbar">
+    <a href="#hero" class="nav-logo">
+      <i class="ph-fill ph-coffee logo-cup-icon"></i>
+      <span class="logo-text">Creatix</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Visit</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg" data-parallax="0.4">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="hero-floaties">
+      <div class="floating-bean bean-a"><i class="ph-fill ph-plant"></i></div>
+      <div class="floating-star star-a"><i class="ph-fill ph-sparkle"></i></div>
+      <div class="floating-star star-b"><i class="ph-fill ph-star"></i></div>
+    </div>
+
+    <div class="hero-mascot-wrap">
+      <img src="images/mascot.png" alt="Creatix mascot" class="mascot-img" />
+    </div>
+
+    <div class="hero-content reveal">
+      <p class="hero-eyebrow">Welcome to your cozy corner <i class="ph-fill ph-sparkle inline-icon"></i></p>
+      <h1 class="hero-title">Creatix</h1>
+      <p class="hero-tagline">Sip. Savor. <span class="wiggle">Smile</span>.</p>
+      <p class="hero-sub">Coffee, pastries, boba & brunch — handcrafted with love and a sprinkle of magic.</p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary">See the Menu</a>
+        <a href="#contact" class="btn btn-ghost">Find Us</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- wave divider -->
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C240,80 480,0 720,32 C960,64 1200,16 1440,40 L1440,80 L0,80 Z" /></svg>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-text reveal">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">A little cafe with a big heart</h2>
+        <p>
+          Creatix started as a tiny corner cart with one espresso machine and a dream:
+          to make people smile, one cup at a time. Today we brew magic every morning —
+          velvety coffee, warm pastries, chewy boba, and brunch plates that feel like a hug.
+        </p>
+        <p>
+          Every drink is made to order, every pastry baked fresh, every guest treated like
+          family. Pull up a chair, stay a while, and let the magic happen. <i class="ph-fill ph-sparkle inline-icon"></i>
+        </p>
+
+        <div class="stats reveal-stagger">
+          <div class="stat">
+            <span class="stat-num" data-count="8">0</span>
+            <span class="stat-label">Years brewing</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="4200">0</span>
+            <span class="stat-label">Cups served daily</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="96">0</span>
+            <span class="stat-label">Smiles per hour</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="27">0</span>
+            <span class="stat-label">Menu creations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu" class="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Yum Yum</p>
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-sub">Made fresh, served with a wink. Hover the cards for a little wiggle.</p>
+      </div>
+
+      <div class="menu-tabs reveal" id="menuTabs">
+        <button class="tab active" data-cat="coffee"><i class="ph ph-coffee"></i> Coffee</button>
+        <button class="tab" data-cat="pastries"><i class="ph ph-cookie"></i> Pastries</button>
+        <button class="tab" data-cat="boba"><i class="ph ph-cup"></i> Boba</button>
+        <button class="tab" data-cat="brunch"><i class="ph ph-fork-knife"></i> Brunch</button>
+      </div>
+
+      <div class="menu-grid reveal-stagger" id="menuGrid">
+        <!-- cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="reviews" class="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Happy Humans</p>
+        <h2 class="section-title">Kind Words</h2>
+        <p class="section-sub">Don't just take our word for it — hear from the regulars.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-seal"><i class="ph-fill ph-star"></i></div>
+          <div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+          <p class="review-text">"The caramel latte changed my life. I dream about it. The vibe is impossibly cozy."</p>
+          <div class="review-author">
+            <span class="review-avatar"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="#F4C2B0"/><circle cx="24" cy="20" r="9" fill="#E8956A"/><ellipse cx="24" cy="14" rx="10" ry="7" fill="#5C3A1E"/><circle cx="20.5" cy="20" r="1.2" fill="#3D2817"/><circle cx="27.5" cy="20" r="1.2" fill="#3D2817"/><path d="M21 24.5c1.2 1.5 3.8 1.5 5 0" stroke="#3D2817" stroke-width="1.2" stroke-linecap="round"/><circle cx="24" cy="38" r="10" fill="#E8956A"/><path d="M16 36c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="#C8965B"/></svg></span>
+            <span><strong>Maya R.</strong><small>Regular since 2019</small></span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-seal"><i class="ph-fill ph-star"></i></div>
+          <div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+          <p class="review-text">"Their brown sugar boba is the best in the city. Chewy pearls, perfect sweetness. 10/10."</p>
+          <div class="review-author">
+            <span class="review-avatar"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="#D4E9C9"/><circle cx="24" cy="20" r="9" fill="#C4A882"/><ellipse cx="24" cy="13" rx="11" ry="6" fill="#3D2817"/><path d="M15 13c0-3 2-6 5-7" stroke="#3D2817" stroke-width="2" stroke-linecap="round"/><circle cx="20.5" cy="20" r="1.2" fill="#3D2817"/><circle cx="27.5" cy="20" r="1.2" fill="#3D2817"/><path d="M21 24c1.5 1.2 4 1.2 5.5 0" stroke="#3D2817" stroke-width="1.2" stroke-linecap="round"/><rect x="18" y="17" width="4" height="2.5" rx="1" fill="#3D2817" opacity="0.15"/><rect x="26" y="17" width="4" height="2.5" rx="1" fill="#3D2817" opacity="0.15"/><circle cx="24" cy="38" r="10" fill="#C4A882"/><path d="M16 36c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="#A68B6B"/></svg></span>
+            <span><strong>Leo K.</strong><small>Boba enthusiast</small></span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-seal"><i class="ph-fill ph-star"></i></div>
+          <div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+          <p class="review-text">"Avocado toast + flat white = my Sunday ritual. Staff remember my name. Love it here."</p>
+          <div class="review-author">
+            <span class="review-avatar"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="#E8D4F0"/><circle cx="24" cy="20" r="9" fill="#D4A574"/><ellipse cx="24" cy="12" rx="12" ry="8" fill="#2C1810"/><path d="M13 15c1-5 5-8 11-8s10 3 11 8" fill="#2C1810"/><circle cx="20.5" cy="20" r="1.2" fill="#3D2817"/><circle cx="27.5" cy="20" r="1.2" fill="#3D2817"/><path d="M22 24.5c.8 1 2.2 1 3 0" stroke="#3D2817" stroke-width="1.2" stroke-linecap="round"/><circle cx="24" cy="38" r="10" fill="#D4A574"/><path d="M16 36c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="#B07A45"/></svg></span>
+            <span><strong>Priya S.</strong><small>Sunday regular</small></span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-seal"><i class="ph-fill ph-star"></i></div>
+          <div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+          <p class="review-text">"Croissants so flaky they should be illegal. The whole place smells like a hug."</p>
+          <div class="review-author">
+            <span class="review-avatar"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="#D4E4F0"/><circle cx="24" cy="20" r="9" fill="#C9956A"/><ellipse cx="24" cy="13" rx="10" ry="7" fill="#6B4A2E"/><path d="M16 14c2-5 6-7 8-7s6 2 8 7" fill="#6B4A2E"/><circle cx="20.5" cy="20" r="1.2" fill="#3D2817"/><circle cx="27.5" cy="20" r="1.2" fill="#3D2817"/><path d="M21 24.5c1.2 1.5 3.8 1.5 5 0" stroke="#3D2817" stroke-width="1.2" stroke-linecap="round"/><rect x="17" y="22" width="5" height="1" rx="0.5" fill="#3D2817" opacity="0.2"/><rect x="26" y="22" width="5" height="1" rx="0.5" fill="#3D2817" opacity="0.2"/><circle cx="24" cy="38" r="10" fill="#C9956A"/><path d="M16 36c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="#A67B52"/></svg></span>
+            <span><strong>Tomás L.</strong><small>Pastry critic</small></span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-seal"><i class="ph-fill ph-star"></i></div>
+          <div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+          <p class="review-text">"Best matcha boba I've had outside of Tokyo. The oat milk foam is *chef's kiss*."</p>
+          <div class="review-author">
+            <span class="review-avatar"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="#C8E6C9"/><circle cx="24" cy="20" r="9" fill="#D4A574"/><ellipse cx="24" cy="14" rx="9" ry="7" fill="#1A1A2E"/><path d="M16 12c1-4 4-6 8-6s7 2 8 6" fill="#1A1A2E"/><circle cx="20.5" cy="20" r="1.2" fill="#3D2817"/><circle cx="27.5" cy="20" r="1.2" fill="#3D2817"/><path d="M22 24c.8 1 2.2 1 3 0" stroke="#3D2817" stroke-width="1.2" stroke-linecap="round"/><circle cx="24" cy="38" r="10" fill="#D4A574"/><path d="M16 36c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="#B07A45"/></svg></span>
+            <span><strong>Suki M.</strong><small>Matcha lover</small></span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-seal"><i class="ph-fill ph-star"></i></div>
+          <div class="review-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+          <p class="review-text">"Bring my laptop here every Friday. The wifi is fast, the plugs are many, and the lattes keep me going."</p>
+          <div class="review-author">
+            <span class="review-avatar"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="24" fill="#FFF9C4"/><circle cx="24" cy="20" r="9" fill="#C9956A"/><ellipse cx="24" cy="13" rx="10" ry="7" fill="#8D6E4C"/><path d="M15 14c2-4 5-6 9-6s7 2 9 6" fill="#8D6E4C"/><circle cx="20.5" cy="20" r="1.2" fill="#3D2817"/><circle cx="27.5" cy="20" r="1.2" fill="#3D2817"/><path d="M21 24.5c1.2 1.5 3.8 1.5 5 0" stroke="#3D2817" stroke-width="1.2" stroke-linecap="round"/><circle cx="24" cy="38" r="10" fill="#C9956A"/><path d="M16 36c0-4.4 3.6-8 8-8s8 3.6 8 8" fill="#A67B52"/></svg></span>
+            <span><strong>Jordan W.</strong><small>Remote worker</small></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal-left">
+        <p class="section-eyebrow">Come Say Hi</p>
+        <h2 class="section-title">Visit Creatix</h2>
+
+        <ul class="info-list">
+          <li><span class="info-ico"><i class="ph ph-map-pin"></i></span>
+            <div><strong>Address</strong><span>42 Maple Lane, Old Town<br />Springfield</span></div>
+          </li>
+          <li><span class="info-ico"><i class="ph ph-clock"></i></span>
+            <div><strong>Hours</strong>
+              <table class="hours">
+                <tr><td>Mon – Fri</td><td>7:00 — 20:00</td></tr>
+                <tr><td>Sat – Sun</td><td>8:00 — 22:00</td></tr>
+              </table>
+            </div>
+          </li>
+          <li><span class="info-ico"><i class="ph ph-phone"></i></span>
+            <div><strong>Phone</strong><span>(555) 014-2789</span></div>
+          </li>
+          <li><span class="info-ico"><i class="ph ph-envelope-simple"></i></span>
+            <div><strong>Email</strong><span>hello@creatix.cafe</span></div>
+          </li>
+        </ul>
+
+        <div class="map-embed">
+          <div class="map-container">
+            <svg viewBox="0 0 400 220" class="stylized-map" xmlns="http://www.w3.org/2000/svg">
+              <!-- Streets grid -->
+              <rect x="0" y="85" width="400" height="50" rx="4" fill="#FBE4C6" opacity="0.6"/>
+              <rect x="0" y="155" width="400" height="50" rx="4" fill="#FBE4C6" opacity="0.4"/>
+              <rect x="170" y="0" width="50" height="220" rx="4" fill="#FBE4C6" opacity="0.6"/>
+              <rect x="60" y="0" width="50" height="220" rx="4" fill="#FBE4C6" opacity="0.4"/>
+              <!-- Street labels -->
+              <text x="195" y="117" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="700" fill="#C8965B">MAPLE LN</text>
+              <text x="195" y="187" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" font-weight="700" fill="#C8965B">4TH AVE</text>
+              <text x="85" y="77" text-anchor="middle" font-family="Poppins, sans-serif" font-size="10" font-weight="600" fill="#C8965B" opacity="0.7" transform="rotate(-90 85 77)">OAK ST</text>
+              <!-- Buildings -->
+              <rect x="10" y="10" width="40" height="60" rx="8" fill="#F0C79A" opacity="0.5"/>
+              <rect x="130" y="10" width="30" height="60" rx="6" fill="#F0C79A" opacity="0.4"/>
+              <rect x="230" y="10" width="50" height="60" rx="8" fill="#F0C79A" opacity="0.5"/>
+              <rect x="310" y="10" width="40" height="60" rx="6" fill="#F0C79A" opacity="0.4"/>
+              <rect x="10" y="145" width="35" height="55" rx="6" fill="#F0C79A" opacity="0.4"/>
+              <rect x="230" y="145" width="45" height="55" rx="8" fill="#F0C79A" opacity="0.5"/>
+              <rect x="310" y="145" width="55" height="55" rx="8" fill="#F0C79A" opacity="0.4"/>
+              <!-- Cafe pin -->
+              <g transform="translate(195, 95)">
+                <circle cx="0" cy="0" r="18" fill="#C8965B" opacity="0.2"/>
+                <circle cx="0" cy="0" r="12" fill="#C8965B"/>
+                <circle cx="0" cy="-3" r="5" fill="#FFF8F0"/>
+                <text x="0" y="20" text-anchor="middle" font-family="Fraunces, serif" font-size="9" font-weight="700" fill="#3D2817">Creatix</text>
+              </g>
+            </svg>
+          </div>
+          <div class="map-text"><i class="ph ph-navigation-arrow"></i> Find us on the corner of Maple &amp; 4th</div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal-right" id="contactForm" novalidate>
+        <h3>Send us a little note</h3>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Jamie Bean" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="jamie@bean.com" required />
+        </div>
+        <div class="field">
+          <label for="msg">Message</label>
+          <textarea id="msg" name="msg" rows="4" placeholder="Say hi, ask about catering, or just tell us your fave drink…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full">Send a Sprinkle <i class="ph-fill ph-sparkle inline-icon"></i></button>
+        <p class="form-note" id="formNote" hidden>Thanks! We'll reply with love soon. <i class="ph-fill ph-heart inline-icon" style="color: #E8A33D;"></i></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand reveal">
+        <i class="ph-fill ph-coffee logo-cup-icon"></i>
+        <span class="logo-text">Creatix</span>
+        <p>Sip. Savor. Smile.</p>
+      </div>
+      <div class="footer-links reveal">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Visit</a>
+      </div>
+      <div class="footer-socials reveal">
+        <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+        <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+        <a href="#" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+      <p class="footer-copy reveal">Made with <i class="ph-fill ph-heart inline-icon" style="color: #E8A33D;"></i> &amp; lots of coffee · Creatix © <span id="year"></span></p>
+      <a href="#hero" class="back-to-top" aria-label="Back to top"><i class="ph ph-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <!-- ===== ITEM MODAL ===== -->
+  <div class="item-modal-overlay" id="itemModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="item-modal">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="modal-emoji" id="modalEmoji"></div>
+      <h3 class="modal-name" id="modalName"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-price" id="modalPrice"></div>
+      <div class="qty-controls">
+        <button class="qty-btn" id="qtyMinus" aria-label="Decrease quantity">&minus;</button>
+        <span class="qty-value" id="qtyValue">1</span>
+        <button class="qty-btn" id="qtyPlus" aria-label="Increase quantity">&plus;</button>
+      </div>
+      <button class="btn btn-primary full modal-add-btn" id="modalAddBtn">Add To Cart</button>
+    </div>
+  </div>
+
+  <!-- ===== FLOATING CART BUTTON ===== -->
+  <button class="floating-cart" id="floatingCart" aria-label="Open cart">
+    <img src="images/cart-icon.png" alt="" class="cart-icon-img" />
+    <span class="cart-badge" id="cartBadge" aria-live="polite">0</span>
+  </button>
+
+  <!-- ===== CART PAGE OVERLAY ===== -->
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-page">
+      <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+
+      <!-- Cart View -->
+      <div class="cart-view" id="cartView">
+        <div class="cart-header">
+          <h2 class="cart-title">Your Order</h2>
+          <p class="cart-subtitle">Review your cozy picks</p>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+          <!-- injected by JS -->
+        </div>
+
+        <div class="cart-empty" id="cartEmpty">
+          <div class="empty-icon"><i class="ph ph-shopping-cart-simple"></i></div>
+          <p class="empty-text">Your cart is empty</p>
+          <p class="empty-sub">Add some cozy treats to get started!</p>
+          <button class="btn btn-primary" id="emptyMenuBtn">Browse Menu</button>
+        </div>
+
+        <div class="cart-summary" id="cartSummary">
+          <div class="summary-row">
+            <span>Total Items</span>
+            <span id="summaryCount">0</span>
+          </div>
+          <div class="summary-row summary-total">
+            <span>Total</span>
+            <span id="summaryTotal">$0.00</span>
+          </div>
+          <button class="btn btn-primary full" id="checkoutBtn">Proceed to Checkout</button>
+          <button class="btn btn-ghost full clear-cart-btn" id="clearCartBtn">Clear Cart</button>
+        </div>
+      </div>
+
+      <!-- Checkout View -->
+      <div class="checkout-view hidden" id="checkoutView">
+        <div class="cart-header">
+          <button class="back-btn" id="backToCart">&larr; Back to Cart</button>
+          <h2 class="cart-title">Checkout</h2>
+          <p class="cart-subtitle">Almost there!</p>
+        </div>
+
+        <div class="checkout-items" id="checkoutItems">
+          <!-- injected by JS -->
+        </div>
+
+        <div class="checkout-summary">
+          <div class="summary-row summary-total">
+            <span>Total</span>
+            <span id="checkoutTotal">$0.00</span>
+          </div>
+        </div>
+
+        <form class="checkout-form" id="checkoutForm" novalidate>
+          <h3 class="checkout-form-title">Delivery Details</h3>
+          <div class="field">
+            <label for="checkoutName">Full Name *</label>
+            <input type="text" id="checkoutName" placeholder="Jamie Bean" required />
+          </div>
+          <div class="field">
+            <label for="checkoutPhone">Phone Number *</label>
+            <input type="tel" id="checkoutPhone" placeholder="(555) 123-4567" required />
+          </div>
+          <div class="field">
+            <label for="checkoutEmail">Email *</label>
+            <input type="email" id="checkoutEmail" placeholder="jamie@bean.com" required />
+          </div>
+          <div class="field">
+            <label for="checkoutAddress">Delivery Address *</label>
+            <input type="text" id="checkoutAddress" placeholder="42 Maple Lane, Springfield" required />
+          </div>
+          <div class="field">
+            <label for="checkoutNotes">Additional Notes</label>
+            <textarea id="checkoutNotes" rows="3" placeholder="Any special requests or allergies…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full">Confirm Order <i class="ph-fill ph-coffee inline-icon"></i></button>
+        </form>
+      </div>
+
+      <!-- Success View -->
+      <div class="success-view hidden" id="successView">
+        <div class="success-content">
+          <div class="success-animation">
+            <div class="success-cup"><i class="ph-fill ph-coffee"></i></div>
+            <div class="success-sparkles">
+              <span class="sparkle s1"><i class="ph-fill ph-sparkle"></i></span>
+              <span class="sparkle s2"><i class="ph-fill ph-star"></i></span>
+              <span class="sparkle s3"><i class="ph-fill ph-sparkle"></i></span>
+              <span class="sparkle s4"><i class="ph-fill ph-heart"></i></span>
+              <span class="sparkle s5"><i class="ph-fill ph-sparkle"></i></span>
+            </div>
+            <div class="success-check">
+              <svg viewBox="0 0 52 52" class="check-svg">
+                <circle cx="26" cy="26" r="25" fill="none" class="check-circle"/>
+                <path fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8" class="check-mark"/>
+              </svg>
+            </div>
+          </div>
+          <h2 class="success-title">Your order is brewing...</h2>
+          <p class="success-sub">Thank you for visiting Creatix.<br/>Your cozy treats are being prepared with love.</p>
+          <div class="success-buttons">
+            <button class="btn btn-primary" id="successMenuBtn">Return to Menu</button>
+            <button class="btn btn-ghost" id="successNewBtn">Place Another Order</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/cart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
